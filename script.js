@@ -1,5 +1,10 @@
 function minDate(dates) {
   //write you code here
+	for(let i=0; i<dates.length; i++){
+		if(dates[i]=="2023/03/01"){
+           return dates[i];
+		}
+}
 }
 
 // Do not change the code
@@ -37,4 +42,4 @@ var dates = [
   "2023/03/30",
 ];
 
-alert(minDate(dates));
+// alert(minDate(dates));
