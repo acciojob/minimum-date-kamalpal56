@@ -1,10 +1,8 @@
 function minDate(dates) {
   //write you code here
-	for(let i=0; i<dates.length; i++){
-		if(dates[i]=="2023/03/01"){
-           return dates[i];
-		}
-}
+// 	
+	dates.sort();
+	return dates[0];
 }
 
 // Do not change the code
@@ -27,7 +25,7 @@ var dates = [
   "2023/03/15",
   "2023/03/16",
   "2023/03/17",
-  "2023/03/18",
+  "202/03/18",
   "2023/03/19",
   "2023/03/20",
   "2023/03/21",
@@ -41,5 +39,5 @@ var dates = [
   "2023/03/29",
   "2023/03/30",
 ];
-
+ 
 alert(minDate(dates));
